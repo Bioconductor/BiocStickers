@@ -1,12 +1,59 @@
-# Stickers for some Bioconductor packages
+# Stickers for Bioconductor packages
 
-This repository contains stickers for some Bioconductor packages. Fork
-this repo and create a pull request if you would like to add a sticker
-for your package too. Please also add your sticker to the main README file
-(ordered alphabetically). Please limit the sticker file size(s) to 500KB.
+This repository contains Bioconductor package stickers. To add a sticker for
+your package, fork this repository and create a pull request. Remember to add
+your sticker to the index in the README file (in alphabetical order).
 
-If you would like to modify existing ones,
-please open an issue and discuss changes with the sticker maintainer.
+If you would like to modify or replace an existing package sticker, open an
+issue or pull request and discuss changes with the sticker maintainer.
+
+## Sticker development guidelines
+
+> [!IMPORTANT]
+> **Please limit the sticker file size(s) to 500KB.**
+
+To start with a new sticker you might want to use one of the templates
+([gimp_template.xcf](template/gimp_template.xcf) (gimp format) or
+[inkscape_template.svg](template/inkscape_template.svg) (Inkscape format)) or
+you might want to look at the
+[`hexSticker`](https://github.com/GuangchuangYu/hexSticker) package to produce
+the sticker entirely in `R`.
+
+You can also find a tutorial
+[Sticker_instructions.png](Tutorial/Sticker_instructions.png)
+to design your stickers manually in `Illustrator`.
+
++ Each sticker should be put into a folder whose name matches the package's
+  name.
++ Each folder should contain a *README.md* providing at least the name of the
+  package and the designer/maintainer of the sticker (which is not necessarily
+  the maintainer of the package).
++ Also add a licence under which you share your sticker in the *README.md*
+  file. A
+  [CC-BY-type licence](https://creativecommons.org/share-your-work/cclicenses/)
+  is a common choice. Otherwise, CC0 applies (see below).
++ The height of the final png should be 5cm, resolution should be at least
+  300dpi.
++ Ensure the sticker artwork fills most of the image canvas and avoid large
+  transparent margins around the hex shape, as this can cause stickers to
+  appear very small (e.g. in the hexwall display).
++ The sticker background should be transparent.
++ It is suggested to use the *Aller* font for the text (available in folder
+  *fonts/Aller*.
++ Ideally, the position of the package name text (bottom line) should be 18mm
+  from the top of the image.
++ See this website for color suggestions:
+  http://www.flatuicolorpicker.com/category/all
+
+# License
+
+Except where otherwise stated, the content and the stickers in this
+repository are licensed under a CC0 1.0 Universal (CC0 1.0) Public
+Domain License.
+
+You can copy, modify, distribute and perform the work, even for
+commercial purposes, all without asking permission. See more details
+[here](https://creativecommons.org/publicdomain/zero/1.0/).
 
 ## Package stickers
 
@@ -331,7 +378,6 @@ Stickers for some of the Bioconductor events.
 <a href="Bioconductor/README.md"><img src="Bioconductor/Bioconductor-rainbow.png" height="100"></a>
 <a href="Bioconductor/README.md"><img src="Bioconductor/Bioconductor-trans.png" height="100"></a>
 
-
 ## Stickers for boards and organizations
 
 <a href="boards/BiocReviewer/README.md"><img src="boards/BiocReviewer/BiocReviewer.png" height="100"></a>
@@ -341,51 +387,3 @@ Stickers for some of the Bioconductor events.
 <a href="boards/EuroBioC/README.md"><img src="boards/EuroBioC/EuroBioC.png" height="100"></a>
 <a href="boards/studentECR/README.md"><img src="boards/studentECR/studentECR-logo.png" height="100"></a>
 
-
-# Sticker development guidelines
-
-To start with a new sticker you might want to use one of the templates
-([gimp_template.xcf](template/gimp_template.xcf) (gimp format) or
-[inkscape_template.svg](template/inkscape_template.svg) (Inkscape format)) or
-you might want to look at the
-[`hexSticker`](https://github.com/GuangchuangYu/hexSticker) package to produce
-the sticker entirely in `R`.
-
-You can also find a tutorial [Sticker_instructions.png](Tutorial/Sticker_instructions.png)
-to design your stickers manually in `Illustrator`.
-
-+ Each sticker should be put into a folder named according to the package.
-+ Each folder should also contain a *README.md* providing at least the name of
-  the package and the designer/maintainer of the sticker (which is not
-  necessarily the maintainer of the package).
-+ Also add a licence under which you share your sticker in the README.md file. A
-  [CC-BY-type licence](https://creativecommons.org/share-your-work/cclicenses/)
-  would be a sensible choice here. Otherwise, CC0 applies (see below).
-+ The height of the final png should be 5cm, resolution should be at least
-  300dpi.
-+ Ensure the sticker artwork fills most of the image canvas and avoid large transparent
-  margins around the hex shape, as this can cause stickers to appear very small
-  (e.g. in the hexwall display).
-+ The area outside the hex should be transparent.
-+ While it is not mandatory, it is suggested to use the *Aller* font for the
-  text (available in folder *fonts/Aller*.
-+ Ideally, the position of the package name text (bottom line) should be 18mm
-  from the top of the image.
-+ Some suggestions for color definitions:
-  http://www.flatuicolorpicker.com/category/all .
-
-# License
-
-Except where otherwise stated, the content and the stickers in this
-repository are licensed under a CC0 1.0 Universal (CC0 1.0) Public
-Domain License.
-
-You can copy, modify, distribute and perform the work, even for
-commercial purposes, all without asking permission. See more details
-[here](https://creativecommons.org/publicdomain/zero/1.0/).
-
-# Sticker processing scripts
-
-- [Use this on BiocStickers to check whether a package is in
-  Bioconductor](https://gist.github.com/LiNk-NY/5f9c2b0e665002eba976751c4e1f36c8),
-  by Marcel Ramos Pérez.
