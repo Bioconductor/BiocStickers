@@ -245,6 +245,7 @@ commercial purposes, all without asking permission. See more details
 <a href="regsplice/README.md"><img src="regsplice/regsplice.png" height="100"></a>
 <a href="ReleaseLaunch/README.md"><img src="ReleaseLaunch/ReleaseLaunch.png" height="100"></a>
 <a href="rhdf5/README.md"><img src="rhdf5/rhdf5.png" height="100"></a>
+<a href="RJMCMCNucleosomes/README.md"><img src="RJMCMCNucleosomes/RJMCMCNucleosomes.png" height="100"></a>
 <a href="RmzTabM/README.md"><img src="RmzTabM/RmzTabM.png" height="100"></a>
 <a href="RNAmodR/README.md"><img src="RNAmodR/RNAmodR.png" height="100"></a>
 <a href="ROTS/README.md"><img src="ROTS/ROTS.png" height="100"></a>
