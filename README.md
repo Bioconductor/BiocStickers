@@ -276,6 +276,7 @@ commercial purposes, all without asking permission. See more details
 <a href="slingshot/README.md"><img src="slingshot/slingshot.png" height="100"></a>
 <a href="smartid/README.md"><img src="smartid/smartid.svg" height="100"></a>
 <a href="sosta/README.md"><img src="sosta/sosta.svg" height="100"></a>
+<a href="SpaNorm/README.md"><img src="SpaNorm/SpaNorm.png" height="100"></a>
 <a href="SparseArray/README.md"><img src="SparseArray/SparseArray.png" height="100"></a>
 <a href="SpatialExperiment/README.md"><img src="SpatialExperiment/SpatialExperiment.png" height="100"></a>
 <a href="SpatialExperimentIO/README.md"><img src="SpatialExperimentIO/SpatialExperimentIO.png" height="100"></a>
