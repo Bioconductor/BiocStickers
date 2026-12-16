@@ -6,3 +6,7 @@
 ## Version 2
 
 <img src=BiocStyle.png height="200">
+
+Version 2 hex sticker generated with Google Gemini (Gemini Image / Nano Banana).
+
+Assisted-by: Google Gemini (Gemini Image / Nano Banana)
