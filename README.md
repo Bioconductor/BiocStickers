@@ -55,6 +55,20 @@ You can copy, modify, distribute and perform the work, even for
 commercial purposes, all without asking permission. See more details
 [here](https://creativecommons.org/publicdomain/zero/1.0/).
 
+## AI-generated and third-party content
+
+If a non-trivial portion of a sticker, generation script, or documentation is
+AI-generated or adapted from another source:
+
++ Disclose it in the pull request (and any related issue) and record the
+  provenance (e.g. `Assisted-by: <tool/model>` or `Adapted from: <source>`) in
+  the PR template's **Provenance details** field, the sticker's *README.md*,
+  and any script comments.
++ Ensure the work can be shared under a CC-BY-type license or CC0 1.0 without
+  infringing copyrights, trademarks, or platform terms.
++ You remain responsible for the sticker's quality, formatting requirements,
+  and upkeep.
+
 ## Package stickers
 
 <p align = "left">
