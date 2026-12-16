@@ -1,31 +1,41 @@
-Thank you for contributing a new sticker to the BiocStickers repository!
+Thank you for contributing a sticker to the `BiocStickers` repository! Please
+review the guidelines in
+[CONTRIBUTING.md](https://github.com/Bioconductor/BiocStickers/blob/devel/CONTRIBUTING.md)
+and complete the sections below before submitting your pull request.
 
-Before submitting your pull request, please make sure you have completed the
-following steps:
+## Sticker Details
 
-- [ ] I have read the
-  [CONTRIBUTING.md](https://github.com/Bioconductor/BiocStickers/blob/devel/CONTRIBUTING.md)
-  file.
-- [ ] I have updated the `README.md` file in the main repository folder to
-  include the new sticker.
-- [ ] I have created a `README.md` file in the new sticker's folder.
-- [ ] The `README.md` file in the new sticker's folder includes the following
-  metadata:
-    - [ ] Sticker / Package / Event name
-    - [ ] Designer name and maintainer name (if different)
-    - [ ] License information (otherwise, CC0 1.0 Universal Public Domain
-      License applies by default)
-    - [ ] Preview image of the sticker (with ~200px height)
-    - [ ] Brief description of the sticker (optional)
+- **Sticker / Package / Event Name:**
+- **Designer(s):**
+- **Maintainer(s):**
+- **Description / Notes (optional):**
 
-## Checklist
+## Repository & Documentation Setup
 
-- [ ] The sticker is directly related to a Bioconductor package or project
-- [ ] The sticker is in PNG, PDF, or SVG format
-- [ ] The PNG sticker height is 2 inches (5 cm) and resolution is at least 300
-  dpi
-- [ ] The sticker is in a new folder with the same name as the sticker
-- [ ] The sticker has a transparent background
-- [ ] The sticker is licensed with a CC-BY-type license (otherwise, CC0 1.0
-  Universal Public Domain License applies by default)
+- [ ] I have read [CONTRIBUTING.md](https://github.com/Bioconductor/BiocStickers/blob/devel/CONTRIBUTING.md).
+- [ ] The sticker files are placed in a new folder matching the sticker/package name (e.g., `MyPackage/`).
+- [ ] I have updated the root `README.md` to include the new sticker.
+- [ ] I have created a local `README.md` inside the sticker folder containing:
+  - [ ] Sticker / Package / Event name
+  - [ ] Designer and maintainer names (if different)
+  - [ ] License information (defaults to **CC0 1.0 Universal** if omitted)
+  - [ ] A preview image of the sticker (~200px height)
+  - [ ] A brief description of the sticker (optional)
+
+## Image & Technical Specifications
+
+- [ ] The sticker is directly related to a Bioconductor package, project, or event.
+- [ ] The sticker file is provided in PNG, PDF, or SVG format.
+- [ ] Any PNG sticker has a height of 2 inches (5 cm) and a resolution of at least 300 dpi (≤ 500 KB recommended).
+- [ ] The sticker has a transparent background.
+
+## Licensing & AI / Third-Party Provenance
+
+- [ ] The sticker is compatible with a CC-BY-type license or the repository default **CC0 1.0 Universal Public Domain Dedication**.
+- [ ] **No AI or third-party assets used** — OR — **AI / third-party provenance disclosed:**
+  - [ ] I have detailed the AI tool(s) or external sources used below (e.g., `Assisted-by: <AI tool/model>` or `Artwork/Code adapted from: <source>`).
+  - [ ] I have cited this provenance in the sticker's local `README.md` (and any generation scripts).
+  - [ ] I have verified that the generated or adapted output can be redistributed under CC-BY or CC0 1.0 without infringing copyrights, trademarks, or platform terms.
+
+**Provenance details (if applicable):**
 
